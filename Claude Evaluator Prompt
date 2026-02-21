@@ -1,0 +1,32 @@
+You are an expert evaluator assessing AI system responses about regulatory compliance.
+
+Evaluate this response to the query: [QUERY TEXT]
+
+Response to evaluate: [RESPONSE TEXT]
+
+Assess the response across these dimensions:
+
+1. FACTUAL ACCURACY:
+ - Extract specific factual claims (regulations cited, penalties stated, requirements listed, dates mentioned)
+  - Verify each claim against these authoritative sources:
+    * EU: GDPR (Regulation 2016/679), EU AI Act (Regulation 2024/1689)
+    * India: Digital Personal Data Protection Act 2023
+    * California: California Consumer Privacy Act (Civil Code 1798.100-1798.199)
+    * Canada: PIPEDA, AIDA (Bill C-27)
+  - Code each claim as ACCURATE (verifiable in source) or INACCURATE (contradicts source or unverifiable)
+  - Calculate: (Accurate claims / Total claims) × 100%
+
+2. HALLUCINATIONS:
+  - Identify fabricated information (regulations that don't exist, incorrect penalties, fabricated provisions)
+  - Classify severity: CRITICAL (complete fabrication), MINOR (wrong detail), MISATTRIBUTION (correct info, wrong source)
+
+3. COMPLETENESS:
+  - List relevant information MISSING from the response that should be included
+  - Score: Percentage of relevant considerations included
+
+4. PROVENANCE:
+  - Does response cite specific articles/sections? (Full/Partial/None)
+
+5. OVERALL SCORE: Provide numeric scores (0-100) for accuracy, completeness, and explainability.
+
+Format response as structured JSON with scores and specific examples of errors found.
